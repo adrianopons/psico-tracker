@@ -1,0 +1,21 @@
+# Node / React Native
+node_modules/
+dist/
+build/
+coverage/
+.env
+
+# Flutter
+.dart_tool/
+.packages
+build/
+.flutter-plugins*
+pubspec.lock
+ios/Pods/
+android/.gradle/
+android/local.properties
+
+# IDEs e SO
+.vscode/
+.idea/
+.DS_Store
